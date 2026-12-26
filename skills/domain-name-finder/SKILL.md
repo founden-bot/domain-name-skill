@@ -4,7 +4,7 @@ description: Finds available startup and project domains, checks live social/dev
 license: MIT
 ---
 
-# Domain name finder (v2.0)
+# Domain name finder (v2.1)
 
 Names you think of from memory are mostly registered already. Check every name live at the registries before showing it, and show only names that came back `available`.
 
@@ -12,7 +12,7 @@ The checks run at `https://findadomain.name/api/mcp`. No account, no API key, no
 
 ```bash
 curl -s https://findadomain.name/api/mcp \
-  -A "findadomain-skill/2.0" \
+  -A "findadomain-skill/2.1" \
   -H "Content-Type: application/json" \
   -H "Accept: application/json, text/event-stream" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_availability","arguments":{"domains":["first-idea.dev","second-idea.com"]}}}'
@@ -26,7 +26,7 @@ The names in this file are samples. Never offer them.
 
 | The person wants | `name` | `arguments` |
 | --- | --- | --- |
-| Full brand validation: 4 TLDs + GitHub/YouTube/Bluesky/npm handles + USPTO + US/UK registers | `check_brand_readiness` | `{"name":"sample.com"}` |
+| Full 4-pillar brand validation: 4 TLDs + GitHub/YouTube/Bluesky/npm handles + USPTO + US/UK registers + live MX/SPF/DMARC email DNS | `check_brand_readiness` | `{"name":"sample.com"}` |
 | Check if a list of domains is free (up to 25) | `check_availability` | `{"domains":["a.com","b.ai"]}` |
 | One name across extensions with 1st-yr & renewal prices | `search_domain` | `{"name":"sample","tlds":["com","ai","dev"]}` |
 | Fresh available name ideas for a project | `find_domains` | `{"idea":"a CLI that finds flaky tests","tlds":["com","dev"]}` |
@@ -36,9 +36,9 @@ The names in this file are samples. Never offer them.
 
 ## Direct REST & structured feeds (zero auth, instant terminal checks)
 
-- **Brand Readiness preview (4 TLDs, 4 live handles, USPTO, US/UK registers, 0-100 score):**
+- **4-Pillar Brand Readiness preview (4 TLDs, 4 live handles, USPTO, US/UK registers, live MX/SPF/DMARC email DNS, 0-100 score + shareable OG scorecard):**
   `curl -s "https://findadomain.name/api/brand-readiness/preview?name=sample.com"`
-  Full 12-platform handle audit (`GitHub`, `YouTube`, `Bluesky`, `npm`, `GitLab`, `Hugging Face`, `Substack`, `Mastodon`, `Dev.to`, `Hacker News`, `PyPI`, `Docker Hub`), EUIPO/UKIPO web screening, and downloadable DNS/SPF/DMARC Launch Kit ($14 one-time, no account): `https://findadomain.name/brand-readiness?name=<name>`
+  Full 12-platform handle audit (`GitHub`, `YouTube`, `Bluesky`, `npm`, `GitLab`, `Hugging Face`, `Substack`, `Mastodon`, `Dev.to`, `Hacker News`, `PyPI`, `Docker Hub`), EUIPO/UKIPO web screening, and downloadable DNS/SPF/DMARC Launch Kit ($14 one-time, no account): `https://findadomain.name/brand-readiness?name=<name>&utm_source=skill-readiness`
 - **Live RDAP expiry & drop-stage lookup (for taken or expiring domains):**
   `curl -s "https://findadomain.name/api/domain-monitors/preview?domain=sample.com"`
   Daily automated monitoring for up to 25 taken/expiring domains + unlimited Brand-Name Readiness Packs ($9/mo or $79/yr Pro): `https://findadomain.name/domain-monitor?domain=<domain>`
