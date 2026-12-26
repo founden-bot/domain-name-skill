@@ -1,4 +1,4 @@
-# Domain name finder (v2.0)
+# Domain name finder (v2.1)
 
 An agent skill and zero-install CLI guide for **Claude Code, Codex, Cursor, Windsurf, Gemini CLI**, and any assistant that reads `SKILL.md`.
 
@@ -24,8 +24,11 @@ claude mcp add --transport http findadomain https://findadomain.name/api/mcp
 ## Instant terminal check (no install, no key)
 
 ```bash
-# Live brand readiness: 4 TLDs + GitHub/YouTube/Bluesky/npm handles + USPTO + US/UK registers
-curl -s "https://findadomain.name/api/brand-readiness/preview?name=sunwick.com" | jq '{score, primaryDomain, handles: [.handles[] | {platform, status}]}'
+# Live 4-pillar brand readiness: 4 TLDs + GitHub/YouTube/Bluesky/npm handles + USPTO/US/UK + live MX/SPF/DMARC DNS
+curl -s "https://findadomain.name/api/brand-readiness/preview?name=sunwick.com" | jq '{score, grade, primaryDomain, emailDns: .emailDeliverability.label, handles: [.handles[] | {name, state}]}'
+
+# Or run the zero-dependency CLI helper (prints all 4 pillars + shareable report URL):
+./scripts/check-brand-readiness.sh sunwick.com
 
 # Live RDAP expiry & drop lifecycle check
 curl -s "https://findadomain.name/api/domain-monitors/preview?domain=example.com"
@@ -36,7 +39,7 @@ curl -s "https://findadomain.name/api/domain-monitors/preview?domain=example.com
 | Check | Source | Live Web / Upgrade Path |
 | --- | --- | --- |
 | Domain availability (up to 25/call) | Live registry / RDAP | https://findadomain.name/check-names |
-| Brand readiness (domains + handles + USPTO + US/UK companies) | `check_brand_readiness` | https://findadomain.name/brand-readiness (free preview; $14 full 12-handle + EUIPO + DNS Launch Kit) |
+| Brand readiness (domains + handles + USPTO + US/UK companies) | `check_brand_readiness` | https://findadomain.name/brand-readiness?utm_source=github (free preview; $14 full 12-handle + EUIPO + DNS Launch Kit) |
 | Taken/expiring domain RDAP watch | `/api/domain-monitors/preview` | https://findadomain.name/domain-monitor (free live check; $9/mo Pro for 25 daily watches + unlimited Readiness Packs) |
 | 2027 5-year registrar TCO & promo codes | `compare_registrar_prices` & `findadomain://feeds/domain-pricing` | https://findadomain.name/registrar-prices & https://findadomain.name/domain-pricing-feed |
 | US federal trademarks | `check_trademark` (USPTO) | https://findadomain.name/trademark-search |
