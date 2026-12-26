@@ -1,44 +1,51 @@
-# Domain name finder
+# Domain name finder (v2.0)
 
-An agent skill that finds a name whose domain you can still register. Works in Claude Code, Codex, Cursor, Gemini CLI and any other assistant that reads `SKILL.md`.
+An agent skill and zero-install CLI guide for **Claude Code, Codex, Cursor, Windsurf, Gemini CLI**, and any assistant that reads `SKILL.md`.
 
-Ask an assistant for a name and it will suggest ones that were taken years ago. This skill makes it check first, at the registries, and show only the names that are free, with what each costs in the first year and every year after.
+Ask an AI assistant for a startup or package name and it will suggest domains taken years ago. This skill checks every name live at the registries, screens live developer/social handles and USPTO trademarks, and compares real 2027 5-year registrar renewal costs (Spaceship, Dynadot, Namecheap, GoDaddy, Porkbun, Cloudflare, IONOS).
 
-```
+```bash
 npx skills add founden-bot/domain-name-skill
 ```
 
-Or in Claude Code, as a plugin:
+Or in Claude Code as a plugin:
 
-```
+```bash
 /plugin marketplace add founden-bot/domain-name-skill
 /plugin install domain-name-finder@domain-names
 ```
 
-Or copy `skills/domain-name-finder` into your project's `.claude/skills` or `.agents/skills`.
+Or connect the free, unauthenticated remote MCP server directly:
 
-## Then ask
+```bash
+claude mcp add --transport http findadomain https://findadomain.name/api/mcp
+```
 
-- "Name this project and find me a free .dev"
-- "Is the .com of this repo's name taken? What else could I use?"
-- "I need a .ai for a support bot, under $100 a year to keep"
-- "Check these ten names and tell me which are trademarks"
+## Instant terminal check (no install, no key)
 
-## What it can look up
+```bash
+# Live brand readiness: 4 TLDs + GitHub/YouTube/Bluesky/npm handles + USPTO + US/UK registers
+curl -s "https://findadomain.name/api/brand-readiness/preview?name=sunwick.com" | jq '{score, primaryDomain, handles: [.handles[] | {platform, status}]}'
 
-| Check | Where the answer comes from |
-| --- | --- |
-| Is a domain free | The ending's own registry, at the moment you ask |
-| First year and renewal price | Registrars' current prices |
-| US trademarks | The USPTO register |
-| Company names | Business registers of six US states, and Companies House in the UK |
+# Live RDAP expiry & drop lifecycle check
+curl -s "https://findadomain.name/api/domain-monitors/preview?domain=example.com"
+```
 
-No account and no API key. It is one HTTPS request to `findadomain.name/api/mcp`, which is also a [remote MCP server](https://findadomain.name/mcp) if you prefer that.
+## What it checks live (7 MCP tools + 5 MCP Resources)
 
-## Good to know
+| Check | Source | Live Web / Upgrade Path |
+| --- | --- | --- |
+| Domain availability (up to 25/call) | Live registry / RDAP | https://findadomain.name/check-names |
+| Brand readiness (domains + handles + USPTO + US/UK companies) | `check_brand_readiness` | https://findadomain.name/brand-readiness (free preview; $14 full 12-handle + EUIPO + DNS Launch Kit) |
+| Taken/expiring domain RDAP watch | `/api/domain-monitors/preview` | https://findadomain.name/domain-monitor (free live check; $9/mo Pro for 25 daily watches + unlimited Readiness Packs) |
+| 2027 5-year registrar TCO & promo codes | `compare_registrar_prices` & `findadomain://feeds/domain-pricing` | https://findadomain.name/registrar-prices & https://findadomain.name/domain-pricing-feed |
+| US federal trademarks | `check_trademark` (USPTO) | https://findadomain.name/trademark-search |
+| US (6 states) & UK company registers | `check_company_name` | https://findadomain.name/business-name-search |
 
-The names you check are sent to findadomain.name. It keeps the searched words, without who asked. It cannot buy or reserve a domain.
+## Also listed on
 
-Made by [Findadomain.name](https://findadomain.name). We earn a commission when somebody registers through some of the links in the answers. The price is the same for you.
+- Official MCP Registry: `name.findadomain/domain-finder` (v1.0.3)
+- Claude Connector Directory: https://claude.ai/directory/findadomain
+- Structured CC BY 4.0 Feeds (JSON, NDJSON, CSV, Markdown): https://findadomain.name/feeds/index.json
 
-MIT license. Something wrong or missing? Open an issue.
+Made by [Findadomain.name](https://findadomain.name). Some registrar links earn a commission at no extra cost to you. MIT license.
