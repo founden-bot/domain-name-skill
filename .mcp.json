@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "findadomain": {
+      "type": "http",
+      "url": "https://findadomain.name/api/mcp"
+    }
+  }
+}

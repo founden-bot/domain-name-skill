@@ -1,16 +1,31 @@
 {
   "name": "domain-names",
-  "owner": { "name": "Findadomain.name", "url": "https://findadomain.name" },
-  "metadata": { "description": "Find a name whose domain can still be registered, checked live at the registries." },
+  "owner": {
+    "name": "Findadomain.name",
+    "url": "https://findadomain.name"
+  },
+  "metadata": {
+    "description": "Find a name whose domain can still be registered, checked live at the registries."
+  },
+  "renames": {
+    "domain-name-finder": "findadomain"
+  },
   "plugins": [
     {
-      "name": "domain-name-finder",
+      "name": "findadomain",
       "source": "./",
-      "description": "Finds a name and a domain that can still be registered, checked live at the registries, with first-year and renewal prices, US trademarks and company registers.",
-      "version": "1.0.0",
+      "description": "Finds names whose domain can still be registered, checked live at the registries, with first-year and renewal prices, US trademarks and company registers.",
+      "version": "2.3.0",
       "license": "MIT",
       "homepage": "https://findadomain.name",
-      "keywords": ["domain", "domain name", "naming", "startup", "availability", "trademark"]
+      "keywords": [
+        "domain",
+        "domain name",
+        "naming",
+        "startup",
+        "availability",
+        "trademark"
+      ]
     }
   ]
 }
