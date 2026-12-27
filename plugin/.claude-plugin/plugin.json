@@ -1,0 +1,20 @@
+{
+  "name": "findadomain",
+  "displayName": "Findadomain",
+  "version": "2.3.1",
+  "description": "Finds startup, product, and business names whose domains can still be registered, checked live at the registries, with first-year and renewal prices, US federal trademarks, and company registers.",
+  "author": {
+    "name": "Findadomain"
+  },
+  "homepage": "https://findadomain.name",
+  "privacyPolicyUrl": "https://findadomain.name/legal/privacy",
+  "license": "MIT",
+  "keywords": [
+    "domain",
+    "domain name",
+    "naming",
+    "startup",
+    "availability",
+    "trademark"
+  ]
+}
