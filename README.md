@@ -2,7 +2,7 @@
 
 Ask an assistant for a startup, app or package name and it suggests domains that were registered years ago. This plugin makes it check every name live at the registries first, so the names it shows can still be registered.
 
-It works in Claude Code, Claude Cowork, Gemini CLI, Grok Build (Cursor), Codex and any assistant that reads `SKILL.md` or connects to a remote MCP server. It is free, with no account and no key.
+It works in Claude Code, Claude Cowork, Gemini CLI, Cursor, Codex and any assistant that reads `SKILL.md` or connects to a remote MCP server. It is free, with no account and no key.
 
 ## What you can ask
 
