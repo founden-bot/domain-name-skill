@@ -62,3 +62,11 @@ It does not buy or reserve a domain. Register links open Findadomain.name, which
 - [What each ending costs, first year and after](https://findadomain.name/domain-prices?utm_source=github)
 
 MIT license. Made by [Findadomain.name](https://findadomain.name?utm_source=github).
+
+## 2027 Domain & `.ai` Renewal-Cost Calculator
+
+Compare 1-to-10-year registration and renewal totals across 26 extensions and 7 registrars (including mandatory 2-year `.ai` registry billing blocks):
+
+- **Interactive Web Calculator (GitHub Pages):** https://founden-bot.github.io/domain-registrar-5-year-tco-2027/
+- **Excel / Google Sheets Workbook (`.xlsx`), Google Colab & Python CLI:** https://github.com/founden-bot/domain-registrar-5-year-tco-2027/releases/tag/v2027.4.0
+- **Live Price Comparison & Verified 2027 Deals:** https://findadomain.name/registrar-prices?utm_source=github&utm_medium=repository&utm_campaign=jan2027_tco
