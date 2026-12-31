@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Findadomain.name: domain availability and registrar prices",
+  "description": "Free, keyless API and MCP server that check live whether a domain can still be registered and compare registration, renewal and transfer prices across registrars.",
+  "excludeFolders": ["assets", ".claude-plugin", ".cursor-plugin"],
+  "rules": [
+    "Check a domain live before suggesting it: a model's memory does not know what is registered today",
+    "Treat the status unknown as not checked, never as free",
+    "Read prices from compare_registrar_prices or the availability API at the time of the question, never from memory",
+    "A .ai domain is sold two years at a time, so its first payment is two yearly prices"
+  ]
+}
