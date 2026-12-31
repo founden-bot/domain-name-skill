@@ -56,6 +56,7 @@ It does not buy or reserve a domain. Register links open Findadomain.name, which
 
 ## On the web
 
+- [Tested examples in curl, Python and JavaScript](docs/examples.md)
 - [Check a list of names](https://findadomain.name/check-names?utm_source=github)
 - [Free availability API, no key](https://findadomain.name/bulk-domain-search/availability-api?utm_source=github): up to 25 domains a call, as JSON
 - [Free .ai names by field](https://findadomain.name/available-ai-domains?utm_source=github)
