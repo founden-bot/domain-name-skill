@@ -15,7 +15,7 @@
       "name": "findadomain",
       "source": "./",
       "description": "Finds names whose domain can still be registered, checked live at the registries, with first-year and renewal prices, US trademarks and company registers.",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "license": "MIT",
       "homepage": "https://findadomain.name",
       "keywords": [

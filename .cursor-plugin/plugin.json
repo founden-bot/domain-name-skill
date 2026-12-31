@@ -1,7 +1,7 @@
 {
   "name": "findadomain",
   "displayName": "Findadomain.name",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Finds names whose domain can still be registered, checked live at the registries, with first-year and renewal prices, US trademarks and company registers.",
   "author": {
     "name": "Findadomain.name",
@@ -21,7 +21,7 @@
   "logo": "assets/logo.svg",
   "mcpServers": {
     "findadomain": {
-      "url": "https://findadomain.name/api/mcp"
+      "url": "https://findadomain.name/api/mcp/connect"
     }
   }
 }
