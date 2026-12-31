@@ -70,3 +70,16 @@ Compare 1-to-10-year registration and renewal totals across 26 extensions and 7 
 - **Interactive Web Calculator (GitHub Pages):** https://founden-bot.github.io/domain-registrar-5-year-tco-2027/
 - **Excel / Google Sheets Workbook (`.xlsx`), Google Colab & Python CLI:** https://github.com/founden-bot/domain-registrar-5-year-tco-2027/releases/tag/v2027.4.0
 - **Live Price Comparison & Verified 2027 Deals:** https://findadomain.name/registrar-prices?utm_source=github&utm_medium=repository&utm_campaign=jan2027_tco
+
+## Live 60+ TLD Registration, Renewal & Transfer Comparator (Updated Dec 31, 2026)
+
+Version 2.5.0 connects directly to Findadomain.name's upgraded keyless MCP server (`https://findadomain.name/api/mcp`, Official MCP Registry `name.findadomain/domain-finder` v1.0.5) and OAuth 2.1 endpoint (`https://findadomain.name/api/mcp/connect` for Grok Bot and Cursor Marketplace).
+
+Use `compare_registrar_prices` for live first-year, standard renewal, transfer, and 5-year/6-year totals across 60+ extensions (verified Dec 30-31, 2026):
+
+- `.com`: Spaceship $3.80 yr 1 (with code) / $10.88 renewal ($47.32 over 5 years, $10.38 transfer) or Dynadot $11.62 flat ($58.10 over 5 years)
+- `.ai`: Spaceship $159.96 per 2 years ($479.88 over 6 years, $159.96 transfer) vs Dynadot $171.20 per 2 years ($513.60 over 6 years)
+- `.dev`: Dynadot $8.00 yr 1 / $12.50 renewal ($58.00 over 5 years, $12.50 transfer) vs Namecheap $95.70 over 5 years
+- `.io`: Spaceship $14.98 yr 1 (with code) / $51.75 renewal ($221.98 over 5 years, $51.75 transfer)
+
+Browse live comparisons in your browser: [Domain Prices](https://findadomain.name/domain-prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist) | [2027 Transfer Deals](https://findadomain.name/domain-transfer-deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist) | [Registrar Comparisons](https://findadomain.name/compare?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist)
