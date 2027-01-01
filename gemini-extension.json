@@ -1,6 +1,6 @@
 {
   "name": "findadomain",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "description": "Live domain availability, 60+ TLD registration, renewal & transfer price comparisons, US trademarks, and company registers via keyless MCP.",
   "mcpServers": {
     "findadomain": {

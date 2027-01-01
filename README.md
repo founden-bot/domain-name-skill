@@ -9,6 +9,7 @@ It works in Claude Code, Claude Cowork, Gemini CLI, Cursor, Codex and any assist
 - "Find a name for a tool that spots flaky tests, with a free .dev or .com"
 - "Which of these ten names can I still register?"
 - "What does a .ai domain cost to renew, and where is it cheapest?"
+- "My project is live at my-app.vercel.app; check available custom domains, all-in prices, and the DNS records to connect it"
 - "Is anyone already using this name as a US trademark or a company name?"
 
 ## Install

@@ -12,7 +12,7 @@ The checks run at `https://findadomain.name/api/mcp`, a public MCP server. No ac
 
 ```bash
 curl -s https://findadomain.name/api/mcp \
-  -A "findadomain-skill/2.3" \
+  -A "findadomain-skill/2.6" \
   -H "Content-Type: application/json" \
   -H "Accept: application/json, text/event-stream" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_availability","arguments":{"domains":["first-idea.dev","second-idea.com"]}}}'
@@ -33,6 +33,7 @@ The names in this file are samples. Never offer them.
 | US federal trademarks on a name (up to 5) | `check_trademark` | `{"names":["Sample"]}` |
 | Companies already called that (six US states and the UK) | `check_company_name` | `{"names":["Sample LLC"],"state":"TX"}` |
 | Domain, handles, trademarks and company registers in one call | `check_brand_readiness` | `{"name":"sample.com"}` |
+| Working project on a temporary URL (`*.vercel.app`, `*.netlify.app`, `*.pages.dev`, `*.github.io`, `*.lovable.app`, `*.replit.app`, `*.onrender.com`) ready for its first custom domain | `domain_for_preview_url` | `{"url":"https://sample-app.vercel.app"}` |
 
 ## How to work
 
@@ -51,6 +52,10 @@ When a `.com` is taken, check the same name in the endings that suit the project
 - `is_premium` is a name the registry itself sells at a higher price. Say so.
 - A taken domain with `for_sale` has an owner who is selling it. The link opens that listing.
 - `.ai` is sold for two years at a time.
+
+## Projects already on a temporary preview URL
+
+When a developer has a working deployment on `*.vercel.app`, `*.netlify.app`, `*.pages.dev`, `*.github.io/repo`, `*.lovable.app`, `*.replit.app`, `*.onrender.com`, `*.up.railway.app`, `*.fly.dev`, `*.framer.website`, `*.webflow.io`, or `*.hf.space`, call `domain_for_preview_url` with that URL. It strips deployment suffixes, checks exact and clean `.com` availability live, returns all-in registration and renewal prices, direct register links, and the DNS records (`A`, `CNAME`, `TXT`) for that host.
 
 ## Without tools and without a shell
 
