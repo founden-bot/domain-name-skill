@@ -44,7 +44,7 @@ https://findadomain.name/api/mcp
 | Part | What it does |
 | --- | --- |
 | `skills/domain-name-finder` | Teaches the assistant to write candidates, check them in one call and show only the free ones |
-| MCP server `findadomain` | Seven tools: name ideas, availability of a list, one name across endings, registrar prices, US trademarks, company registers, and all of them in one call |
+| MCP server `findadomain` | Eight tools: name ideas, availability of a list, one name across endings, registrar prices, preview-URL custom domain + DNS check (`domain_for_preview_url`), US trademarks, company registers, and 4-pillar brand readiness |
 | `scripts/check-brand-readiness.sh` | The combined check from a terminal: `./scripts/check-brand-readiness.sh sunwick.com` |
 
 Domains are looked up at the registries, trademarks at the USPTO, companies in the registers of Texas, New York, Pennsylvania, Colorado, Oregon, Connecticut and the UK.
@@ -85,3 +85,12 @@ Use `compare_registrar_prices` for live first-year, standard renewal, transfer, 
 - `.io`: Spaceship $14.98 yr 1 (with code) / $51.75 renewal ($221.98 over 5 years, $51.75 transfer)
 
 Browse live comparisons in your browser: [Domain Prices](https://findadomain.name/domain-prices?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist) | [2027 Transfer Deals](https://findadomain.name/domain-transfer-deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist) | [Registrar Comparisons](https://findadomain.name/compare?utm_source=github&utm_medium=readme&utm_campaign=jan2027_mcp_dist)
+
+## January 2027 New Business Domain & Launch Blueprint
+
+Launching a new company, LLC, AI startup, or online store in January 2027? Use the interactive live-availability blueprint or read the open CC BY 4.0 JSON feed directly from Claude, Perplexity, Gemini CLI, or Cursor:
+
+- **Interactive Blueprint (Live Availability + 5-Year Renewal Math + Day-1 Stack):** https://findadomain.name/tools/2027-business-domain-blueprint?utm_source=github&utm_medium=repository&utm_campaign=jan2027_blueprint
+- **Open JSON Feed (CC BY 4.0):** https://findadomain.name/feeds/january-2027-business-launch.json
+- **MCP Resource URI:** `findadomain://feeds/january-2027-business-launch`
+- **January 2027 Business Names & Deals:** https://findadomain.name/business-names-2027?utm_source=github&utm_campaign=jan2027_blueprint and https://findadomain.name/new-year-domain-deals?utm_source=github&utm_campaign=jan2027_blueprint
